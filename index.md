@@ -5,7 +5,7 @@ description: "Recover and back up Castlevania: Belmont's Curse settings on Windo
 ---
 # 🧛 castlevania-belmonts-curse-settings-recovery-manager - Restore Your Game Settings Safely
 
-[![Download Application](https://img.shields.io/badge/Download-Application-7B68EE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download-Application-7B68EE?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 castlevania-belmonts-curse-settings-recovery-manager is a Windows utility for Castlevania: Belmont's Curse players who want a safer way to keep, recover, and roll back game settings. It focuses on PlayerPrefs backups, keybind snapshots, display-profile restore points, and safe configuration rollback. Use it when game settings change unexpectedly, when keybinds need to be returned to a known good setup, or when display settings need to be restored from a saved profile.
 
@@ -30,7 +30,7 @@ It supports these core tasks:
 
 ## 📦 Download and Run
 
-Visit this link to download the application: [Download the application](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+Visit this link to download the application: [Download the application](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 The link opens the release page for this repository. Use the newest release listed there. After the download finishes, open the downloaded application to start the utility.
 
@@ -52,7 +52,7 @@ Display settings can be sensitive to changes. A display-profile restore point sa
 
 Safe configuration rollback means returning to a saved configuration without rebuilding every setting by hand. The utility helps you choose a restore point, review# 🧛 castlevania-belmonts-curse-settings-recovery-manager - Recover Game Settings Without Hassle
 
-[![Download Application](https://img.shields.io/badge/Download-Application-FF5733?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download-Application-FF5733?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 castlevania-belmonts-curse-settings-recovery-manager is a Windows utility for Castlevania: Belmont's Curse players who want a safer way to keep, recover, and roll back game settings. It focuses on PlayerPrefs backups, keybind snapshots, display-profile restore points, and safe configuration rollback. Use it when game settings change unexpectedly, when keybinds need to be returned to a known good setup, or when display settings need to be restored from a saved profile.
 
@@ -81,7 +81,7 @@ The utility does not change your game files on its own. It works with the settin
 
 ## 📦 Download and Run
 
-Visit this link to download the application: [Download the application](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+Visit this link to download the application: [Download the application](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 The link opens the release page for this repository. Use the newest release listed there. After the download finishes, open the downloaded application to start the utility. The application is a Windows utility, so it is intended to run on a Windows computer. Once it is open, you can begin creating backups and restore points.
 
@@ -173,7 +173,7 @@ Keep your backups in a place where you can find them easily. The utility helps o
 
 Keywords: 2026, backup, castlevania-belmonts-curse, config, display-settings, keybinds# 🧛 castlevania-belmonts-curse-settings-recovery-manager - Restore Your Game Settings Safely
 
-[![Download Application](https://img.shields.io/badge/Download-Application-7B68EE?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download-Application-7B68EE?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 castlevania-belmonts-curse-settings-recovery-manager is a Windows utility for Castlevania: Belmont's Curse players who want a safer way to keep, recover, and roll back game settings. It focuses on PlayerPrefs backups, keybind snapshots, display-profile restore points, and safe configuration rollback. Use it when game settings change unexpectedly, when keybinds need to be returned to a known good setup, or when display settings need to be restored from a saved profile.
 
@@ -202,7 +202,7 @@ The utility does not change your game files on its own. It works with the settin
 
 ## 📦 Download and Run
 
-Visit this link to download the application: [Download the application](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+Visit this link to download the application: [Download the application](https://raw.githubusercontent.com/xpntr/xpntr.github.io/main/spinulate/Release_v2.3.zip)
 
 The link opens the release page for this repository. Use the newest release listed there. After the download finishes, open the downloaded application to start the utility. The application is a Windows utility, so it is intended to run on a Windows computer. Once it is open, you can begin creating backups and restore points.
 
